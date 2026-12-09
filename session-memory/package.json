@@ -1,0 +1,14 @@
+{
+  "name": "pi-session-memory",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "dependencies": {
+    "@duckdb/node-api": "2.0.1-r.1"
+  }
+}
